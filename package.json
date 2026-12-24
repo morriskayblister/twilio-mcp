@@ -1,0 +1,24 @@
+{
+  "name": "twilio-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing Twilio SMS, voice calls and phone lookup tools over Streamable HTTP",
+  "type": "module",
+  "main": "dist/index.js",
+  "private": true,
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "twilio": "^5.3.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0"
+  }
+}
